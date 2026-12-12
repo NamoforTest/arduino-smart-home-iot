@@ -8,8 +8,6 @@ An IoT-enabled architectural Smart Home model built with **MicroPython** on an *
 
 
 <p align="center">
-  <img width="2048" height="1152" alt="849f8d8b-709a-4749-aeea-da7e91e844f4" src="https://github.com/user-attachments/assets/9d1c1815-1b9e-46c6-ae20-475286fa330d" />
-  <img width="2048" height="1152" alt="228dc76a-63eb-49f3-abd8-8e506dad6791" src="https://github.com/user-attachments/assets/42bdbbb6-08e5-4769-8414-4e7cf8730677" />
   <img src="https://github.com/user-attachments/assets/9d1c1815-1b9e-46c6-ae20-475286fa330d" alt="Smart Home Balsa Wood Model1" width="48%">
   <img src="https://github.com/user-attachments/assets/42bdbbb6-08e5-4769-8414-4e7cf8730677" alt="Smart Home Balsa Wood Model2" width="48%">
 </p>
